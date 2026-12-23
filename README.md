@@ -2,6 +2,8 @@
 
 I build backend services in Java and Spring Boot, and small data-driven web apps.
 
+**Portfolio:** [questyq.github.io/resume-dashboard](https://questyq.github.io/resume-dashboard/)
+
 ### Currently building
 
 **[bello-api](https://github.com/QuestyQ/bello-api)**: the backend for Bello, an app for shift workers that handles rosters across timezones, schedule sharing with family, and household money. Java 25, Spring Boot 4, PostgreSQL and Testcontainers. Every design decision is written up in the repo alongside the test that backs it.
